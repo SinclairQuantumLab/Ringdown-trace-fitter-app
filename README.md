@@ -1,4 +1,4 @@
-# cavilinq
+# Ringdown trace fitter app
 
 Run the Rigol Fabry-Perot ringdown GUI:
 
